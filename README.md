@@ -10,7 +10,8 @@ Welcome to the official documentation for **HLP**, an in silico method developed
 
 Sharma, A., Singla, D., Rashid, M., & Raghava, G. P. S. (2014). 
 **Designing of peptides with desired half-life in intestine-like environment.** *BMC Bioinformatics*, 15, 282. 
-[https://doi.org/10.1186/1471-2105-15-282](https://doi.org/10.1186/1471-2105-15-282)
+[https://doi.org/10.1186/1471-2105-15-282](https://doi.org/10.1186/1471-2105-15-282)   
+Zonedo:-(https://doi.org/10.5281/zenodo.20096828)
 
 ---
 
