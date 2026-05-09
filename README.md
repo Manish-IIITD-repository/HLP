@@ -2,7 +2,7 @@
 
 Welcome to the official documentation for **HLP**, an in silico method developed to predict the half-life of peptides in an intestine-like environment. While peptides are excellent drug candidates due to their specificity and low toxicity, their use is often hindered by high susceptibility to protease degradation. HLP allows researchers to design peptides with optimized physicochemical properties and improved stability.
 
-**Web Server:** [http://crdd.osdd.net/raghava/hlp/](http://crdd.osdd.net/raghava/hlp/)
+**Web Server:** [http://crdd.osdd.net/raghava/hlp/](http://crdd.osdd.net/raghava/hlp/)(https://webs.iiitd.edu.in/raghava/hlp)
 
 ---
 
